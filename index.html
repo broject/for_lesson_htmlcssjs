@@ -2,114 +2,14 @@
 
 <head>
     <!-- дараагийн хичээл дээр fontawesome зааж өгнө -->
-    <style>
-        body {
-            background-color: rgb(16, 41, 80);
-            /* #201654; */
-            font-family: "Rubik", sans-serif;
-            padding: 0px;
-            margin: 0px;
-        }
-
-        h1 {
-            color: orange;
-        }
-
-        .my-topbar {
-            background-color: #1c3459;
-            padding: 15px 25px;
-        }
-
-        .my-topbar ul {
-            list-style: none;
-            display: block;
-            margin: 0;
-            padding: 0;
-        }
-
-        .my-topbar ul li {
-            display: inline-block;
-            color: white;
-            padding: 10px;
-        }
-
-        .my-topbar ul li a {
-            color: white;
-            text-decoration: none;
-            font-size: 14px;
-            color: rgba(255, 255, 255, 0.8);
-        }
-
-        .my-topbar ul li a:hover {
-            color: #097bed;
-        }
-
-        .my-logo {
-            padding: 15px 35px;
-        }
-
-        .my-logo .logo {
-            float: left;
-            width: 50%;
-            color: white;
-            text-transform: uppercase;
-            font-size: 36px;
-            font-weight: bold;
-        }
-
-        .my-logo .logo span:first-child {
-            color: orange;
-        }
-
-        .my-logo img {
-            width: 50%;
-            height: auto;
-        }
-
-        .my-header {
-            background-color: #097bed;
-            color: white;
-            text-transform: uppercase;
-            font-weight: bold;
-            padding: 15px 35px;
-            display: flex;
-            align-items: center;
-            align-content: space-between;
-        }
-
-        .my-header ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: block;
-        }
-
-        .my-header ul li:first-child {
-            border-left: none;
-        }
-
-        .my-header ul li {
-            display: inline-block;
-            padding: 15px;
-            font-size: 15px;
-            border-left: 1px solid rgba(255, 255, 255, 0.2);
-            font-weight: 500;
-        }
-
-        .my-header .menu-search-box {
-            background-color: #086ed5;
-            position: relative;
-        }
-
-        .my-header .menu-search-box input {
-            background-color: transparent;
-            padding: 15px;
-            outline: none;
-        }
-    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./header.css" />
+    <link rel="stylesheet" href="./widgets.css" />
 </head>
 
 <body>
+
     <div class="my-topbar">
         <nav>
             <ul>
@@ -121,12 +21,16 @@
             </ul>
         </nav>
     </div>
+
     <br />
+
     <div class="my-logo">
         <div class="logo"><span>Next</span><span>Page</span></div>
         <img src="/images/top_banner.png" />
     </div>
+
     <br />
+
     <div class="my-header">
         <nav>
             <ul>
@@ -141,6 +45,16 @@
             <input type="text" placeholder="Search For">
             <button type="submit" class="submit-btn"><i class="fa fa-search"></i></button>
         </div>
+    </div>
+
+    <div style="color: white; padding: 50px;">
+        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-gear"></i>
+        <i class="fa-solid fa-image"></i>
+        <i class="fa-solid fa-trash"></i>
+        <i class="fa-solid fa-download"></i>
+        <i class="fa-brands fa-facebook-f my-fb-icon"></i>
     </div>
 </body>
 
