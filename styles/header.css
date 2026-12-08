@@ -1,30 +1,79 @@
 .my-topbar {
     background-color: #1c3459;
     padding: 15px 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.my-topbar ul {
+.my-topbar nav ul {
     list-style: none;
     display: block;
     margin: 0;
     padding: 0;
 }
 
-.my-topbar ul li {
+.my-topbar nav ul li {
     display: inline-block;
     color: white;
     padding: 10px;
 }
 
-.my-topbar ul li a {
+.my-topbar nav ul li a {
     color: white;
     text-decoration: none;
     font-size: 14px;
     color: rgba(255, 255, 255, 0.8);
 }
 
-.my-topbar ul li a:hover {
+.my-topbar nav ul li a:hover {
     color: #097bed;
+}
+
+.my-topbar .social-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: white;
+}
+
+.my-topbar .social-buttons span {
+    border-right: 1px solid rgb(73, 93, 122);
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    padding-right: 20px;
+    margin-right: 17px;
+}
+
+.my-topbar .social-buttons .fa-calendar {
+    margin-right: 5px;
+}
+
+.my-topbar .social-buttons .fa-brands {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    vertical-align: middle;
+    text-align: center;
+    line-height: 30px;
+    margin-inline: 5px;
+}
+
+.my-topbar .social-buttons .fa-facebook-f {
+    background-color: #3b5998;
+}
+
+.my-topbar .social-buttons .fa-twitter {
+    background-color: #55acee;
+}
+
+.my-topbar .social-buttons .fa-youtube {
+    background-color: #d42428;
+}
+
+.my-topbar .social-buttons .fa-instagram {
+    background-color: #6c27b3;
 }
 
 .my-logo {
