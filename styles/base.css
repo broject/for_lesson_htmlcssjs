@@ -69,3 +69,13 @@ textarea::placeholder {
     padding-left: 50px;
     padding-right: 50px;
 }
+
+.margin-top-15 {
+    margin-top: 15px;
+}
+
+.clearafter {
+    clear: both;
+    display: block;
+    content: "";
+}

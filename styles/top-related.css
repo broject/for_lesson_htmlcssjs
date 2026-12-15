@@ -1,0 +1,28 @@
+.my-related-items {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: space-between;
+    padding: 35px;
+    gap: 15px;
+}
+
+.my-related-items .items {
+    color: white;
+    flex: 1;
+}
+
+.my-related-items .items h5 {
+    font-size: 15px;
+}
+
+.my-related-items .items img {
+    width: 100%;
+    aspect-ratio: 1/0.75;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.my-related-items .items p {
+    font-size: 12px;
+}
