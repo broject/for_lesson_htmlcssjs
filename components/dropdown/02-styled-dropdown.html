@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS загвартай dropdown</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+      background: #f5f6f8;
+    }
+
+    .dropdown {
+      position: relative;
+      width: 240px;
+    }
+
+    .dropdown summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 12px 14px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      background: white;
+    }
+
+    .dropdown summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .dropdown summary::after {
+      content: "▾";
+      float: right;
+    }
+
+    .dropdown[open] summary::after {
+      content: "▴";
+    }
+
+    .dropdown ul {
+      position: absolute;
+      z-index: 10;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      padding: 5px;
+      margin: 4px 0 0;
+      list-style: none;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      box-shadow: 0 4px 10px #0002;
+    }
+
+    .dropdown li a {
+      display: block;
+      padding: 10px;
+      color: #222;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+
+    .dropdown li a:hover {
+      background: #eee;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS загвартай dropdown</h1>
+
+  <details class="dropdown">
+    <summary>Ангилал сонгох</summary>
+    <ul>
+      <li><a href="#programming">Програмчлал</a></li>
+      <li><a href="#web">Веб хөгжүүлэлт</a></li>
+      <li><a href="#it">Мэдээллийн технологи</a></li>
+      <li><a href="#design">Дизайн</a></li>
+    </ul>
+  </details>
+</body>
+</html>
